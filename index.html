@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color:white;
+            color:black;
+            transition:background-color 0.5s,color 0.5s
+        }
+        body.Dark{
+            color:white;
+            background-color:black;
+        }
+        button{
+            display:block;
+            margin:5px;
+            color:white;
+            background:black;
+            padding:10px;
+            border-radius:4px;
+        }
+        .textEntry{
+margin-top:20px;
+margin-bottom:15px;
+        }
+    </style>
+</head>
+<body>
+    <h1>The Basement</h1>
+    <p id="story">I want you to find my friend, he is hiding inside a basement.</p>
+    <button onclick="goDark()">Get in the mood</button>
+    <div class="textEntry">Type your name here if you dare!:
+        <input type="text" id="name">
+    </div>
+    <button onclick="typeandscream()">please please don't click me!</button>
+    <button onclick="Finishthestory ()">Tell me what happend.</button>
+    <script>
+        function goDark(){
+            document.body.classList.toggle("Dark")
+        }
+        function typeandscream(){
+            var name=document.getElementById("name").value;
+            alert("I told you not to do that "+name+".")
+        }
+        function Finishthestory(){
+            document.getElementById("story").innerHTML="so i carefully searched the damp dungeon and there you are."
+        }
+    </script>
+</body>
+</html>
